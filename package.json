@@ -1,0 +1,11 @@
+{
+  "name": "agentkit-cli",
+  "version": "0.1.0",
+  "description": "Build and monetize AI agents in minutes",
+  "main": "src/index.js",
+  "bin": { "agentkit": "src/index.js" },
+  "type": "module",
+  "keywords": ["ai", "agent", "cli", "openai", "monetize"],
+  "author": "StackStats Apps LLC",
+  "license": "MIT"
+}
